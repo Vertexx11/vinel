@@ -4,7 +4,7 @@ lucide.createIcons();
 // Mock Users Data
 let users = [
     { username: '0811111111', password: 'password', name: 'คุณสมชาย', role: 'customer', address: '123 ถนนสุขุมวิท กทม 10110' },
-    { username: '0000000000', password: 'password', name: 'Staff A', role: 'staff', address: '-' }
+    { username: 'admin', password: 'password', name: 'Staff A', role: 'staff', address: '-' }
 ];
 let currentUser = null;
 
